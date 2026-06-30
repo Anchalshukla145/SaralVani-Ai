@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+sentence-transformers
+faiss-cpu
+google-generativeai
+easyocr
+pymupdf
+transformers
+torch
+gTTS
+numpy
+python-dotenv
